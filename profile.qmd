@@ -8,8 +8,8 @@ title: "Profile"
 <section class="glance2">
   <div class="kpis">
     <div><b>6</b><small>years of research</small></div>
-    <div><b>10</b><small>publications</small></div>
-    <div><b>160+</b><small>citations</small></div>
+    <div><b>9</b><small>publications</small></div>
+    <div><b>170+</b><small>citations</small></div>
     <div><b>10+</b><small>international conference talks</small></div>
   </div>
 
