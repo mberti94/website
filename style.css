@@ -319,7 +319,7 @@ header#quarto-header.headroom--not-top .navbar{padding:.15rem 0 .1rem!important;
 .featured{margin-bottom:2rem;}
 .others{border-top:1px solid var(--line);}
 .oth{display:flex; flex-direction:column; gap:.35rem; padding:1.3rem 0; border-bottom:1px solid var(--line);}
-.oth b{font-weight:500;}
+.oth b{font-family:var(--serif); font-weight:500; font-size:1.35rem; line-height:1.25;}
 .oth > span{color:#4a3f43;}
 .oth .tags{display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.3rem;}
 .oth .tags .tag{margin-bottom:0;}
