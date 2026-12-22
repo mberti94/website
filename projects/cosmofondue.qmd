@@ -9,7 +9,9 @@ description: "Founding and chairing an international cosmology conference at the
 
 ## Overview
 
-CosmoFONDUE is an international cosmology conference that I founded with my colleagues at the University of Geneva. As chair, I managed the full project lifecycle, from the first idea to the event itself.
+CosmoFONDUE (*Cosmological Fundamental Observables and Novel Discoveries in Universe Evolution*) is an international conference that brings together scientists from all fields of cosmology, to interact in an engaging and inclusive atmosphere and to reflect on promising new research directions. A special focus is put on fostering exchange between junior and senior researchers.
+
+I founded the conference with my colleagues at the University of Geneva and chaired its first edition, held in Geneva in June 2025. As chair, I managed the full project lifecycle, from the first idea to the event itself.
 
 ## What I did
 
@@ -18,7 +20,15 @@ CosmoFONDUE is an international cosmology conference that I founded with my coll
 - **Budget and logistics:** managed the budget, the venue and the practical organisation.
 - **Stakeholder coordination:** worked with 100+ participants, university services and external providers.
 
+## Scientific scope
+
+The conference covers the full history of the Universe, including inflation and the early Universe, the cosmic microwave background, neutrino and particle cosmology, gravitational waves, galaxy surveys and large-scale structure, intensity mapping, supernovae, modified gravity and cosmological tensions.
+
+## A lasting format
+
+CosmoFONDUE continues beyond its first edition: the next edition will take place at CERN, in the Council Chamber, from 25 to 29 January 2027, sponsored by the CERN Department of Theoretical Physics and the CERN-Korea collaboration programme, with 16 invited speakers from Europe, the US and Korea.
+
 ```{=html}
-<p><a class="btn paperbtn" href="https://indico-dpt.unige.ch/event/1/">Conference website</a></p>
+<p><a class="btn paperbtn" href="https://indico.cern.ch/event/1638385/">CosmoFONDUE 2027 website</a></p>
 <a class="backlink" href="../projects.html">← All projects</a>
 ```

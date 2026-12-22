@@ -33,7 +33,7 @@ title: "Projects"
       <div class="tags"><span class="tag">Project management</span><span class="tag">Fundraising</span><span class="tag">Team leadership</span></div>
       <h3><a href="projects/cosmofondue.html">CosmoFONDUE conference</a></h3>
       <p>I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.</p>
-      <div class="foot"><a href="https://indico-dpt.unige.ch/event/1/">Conference website</a><span class="sep">|</span><a href="projects/cosmofondue.html">Read more →</a></div>
+      <div class="foot"><a href="https://indico.cern.ch/event/1638385/">Conference website</a><span class="sep">|</span><a href="projects/cosmofondue.html">Read more →</a></div>
     </div>
   </div>
 
@@ -44,12 +44,14 @@ title: "Projects"
   <div class="oth">
     <b>What will the next giant radio telescope reveal?</b>
     <span>Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.</span>
-    <div class="lk"><a href="projects/radio-forecasts.html">Details</a><a href="https://academic.oup.com/mnras/article/521/3/3221/7070719">Paper</a></div>
+    <div class="tags"><span class="tag">Simulation</span><span class="tag">Bayesian inference</span><span class="tag">Uncertainty quantification</span></div>
+    <div class="foot"><a href="https://academic.oup.com/mnras/article/521/3/3221/7070719">Full paper</a><span class="sep">|</span><a href="projects/radio-forecasts.html">Read more →</a></div>
   </div>
   <div class="oth">
     <b>Which recipes bring more traffic to a recipe website?</b>
     <span>A business case with two classification models that pick high-traffic recipes correctly 85% of the time.</span>
-    <div class="lk"><a href="https://github.com/mberti94/recipe-traffic">GitHub</a><a href="https://mberti94.github.io/recipe-traffic/explorer/">Explorer</a></div>
+    <div class="tags"><span class="tag">Machine learning</span><span class="tag">Classification</span><span class="tag">scikit-learn</span></div>
+    <div class="foot"><a href="https://github.com/mberti94/recipe-traffic">GitHub</a><span class="sep">|</span><a href="https://mberti94.github.io/recipe-traffic/explorer/">Interactive results</a></div>
   </div>
 </div>
 ```

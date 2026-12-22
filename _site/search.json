@@ -130,21 +130,35 @@
     "href": "projects/cosmofondue.html#overview",
     "title": "CosmoFONDUE conference",
     "section": "Overview",
-    "text": "Overview\nCosmoFONDUE is an international cosmology conference that I founded with my colleagues at the University of Geneva. As chair, I managed the full project lifecycle, from the first idea to the event itself."
+    "text": "Overview\nCosmoFONDUE (Cosmological Fundamental Observables and Novel Discoveries in Universe Evolution) is an international conference that brings together scientists from all fields of cosmology, to interact in an engaging and inclusive atmosphere and to reflect on promising new research directions. A special focus is put on fostering exchange between junior and senior researchers.\nI founded the conference with my colleagues at the University of Geneva and chaired its first edition, held in Geneva in June 2025. As chair, I managed the full project lifecycle, from the first idea to the event itself."
   },
   {
     "objectID": "projects/cosmofondue.html#what-i-did",
     "href": "projects/cosmofondue.html#what-i-did",
     "title": "CosmoFONDUE conference",
     "section": "What I did",
-    "text": "What I did\n\nFundraising: raised CHF 12,500 to fund the event.\nTeam leadership: led an organising committee of 6 people.\nBudget and logistics: managed the budget, the venue and the practical organisation.\nStakeholder coordination: worked with 100+ participants, university services and external providers.\n\nConference website\n← All projects"
+    "text": "What I did\n\nFundraising: raised CHF 12,500 to fund the event.\nTeam leadership: led an organising committee of 6 people.\nBudget and logistics: managed the budget, the venue and the practical organisation.\nStakeholder coordination: worked with 100+ participants, university services and external providers."
+  },
+  {
+    "objectID": "projects/cosmofondue.html#scientific-scope",
+    "href": "projects/cosmofondue.html#scientific-scope",
+    "title": "CosmoFONDUE conference",
+    "section": "Scientific scope",
+    "text": "Scientific scope\nThe conference covers the full history of the Universe, including inflation and the early Universe, the cosmic microwave background, neutrino and particle cosmology, gravitational waves, galaxy surveys and large-scale structure, intensity mapping, supernovae, modified gravity and cosmological tensions."
+  },
+  {
+    "objectID": "projects/cosmofondue.html#a-lasting-format",
+    "href": "projects/cosmofondue.html#a-lasting-format",
+    "title": "CosmoFONDUE conference",
+    "section": "A lasting format",
+    "text": "A lasting format\nCosmoFONDUE continues beyond its first edition: the next edition will take place at CERN, in the Council Chamber, from 25 to 29 January 2027, sponsored by the CERN Department of Theoretical Physics and the CERN-Korea collaboration programme, with 16 invited speakers from Europe, the US and Korea.\nCosmoFONDUE 2027 website\n← All projects"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Projects\n\n\n\n  \n    \n    \n      Bayesian inferenceMCMCData-driven reconstruction\n      Data-driven whispers from the dark side of the Universe\n      Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.\n      Full paper|Read more →\n    \n  \n\n  \n    \n    \n      In progressData scienceStatistical modellingHealth data\n      Is my cycle normal?\n      Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.\n      GitHub|Read more →\n    \n  \n\n  \n    \n    \n      Project managementFundraisingTeam leadership\n      CosmoFONDUE conference\n      I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.\n      Conference website|Read more →\n    \n  \n\n\n\nOther projects\n\n  \n    What will the next giant radio telescope reveal?\n    Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.\n    DetailsPaper\n  \n  \n    Which recipes bring more traffic to a recipe website?\n    A business case with two classification models that pick high-traffic recipes correctly 85% of the time.\n    GitHubExplorer"
+    "text": "Projects\n\n\n\n  \n    \n    \n      Bayesian inferenceMCMCData-driven reconstruction\n      Data-driven whispers from the dark side of the Universe\n      Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.\n      Full paper|Read more →\n    \n  \n\n  \n    \n    \n      In progressData scienceStatistical modellingHealth data\n      Is my cycle normal?\n      Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.\n      GitHub|Read more →\n    \n  \n\n  \n    \n    \n      Project managementFundraisingTeam leadership\n      CosmoFONDUE conference\n      I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.\n      Conference website|Read more →\n    \n  \n\n\n\nOther projects\n\n  \n    What will the next giant radio telescope reveal?\n    Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.\n    SimulationBayesian inferenceUncertainty quantification\n    Full paper|Read more →\n  \n  \n    Which recipes bring more traffic to a recipe website?\n    A business case with two classification models that pick high-traffic recipes correctly 85% of the time.\n    Machine learningClassificationscikit-learn\n    GitHub|Interactive results"
   },
   {
     "objectID": "publications.html",
