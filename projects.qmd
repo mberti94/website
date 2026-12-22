@@ -5,7 +5,6 @@ title: "Projects"
 ```{=html}
 <div class="pagehead"><h1><em>Projects</em></h1></div>
 
-<h2 class="projsec">Featured</h2>
 <div class="featured">
 
   <div class="frow">
@@ -19,7 +18,7 @@ title: "Projects"
   </div>
 
   <div class="frow">
-    <a class="pic" href="projects/data-science.html" aria-label="Is my cycle normal?"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice"><rect width="240" height="180" fill="#f3e6e3"/><path d="M20 120 C70 122 90 118 105 116 C118 114 122 70 135 66 C160 60 185 64 198 70 C208 76 212 112 222 118" fill="none" stroke="#b76e79" stroke-width="3" stroke-linecap="round"/><g fill="#b76e79" opacity=".45"><circle cx="35" cy="124" r="2.5"/><circle cx="55" cy="116" r="2.5"/><circle cx="75" cy="123" r="2.5"/><circle cx="95" cy="114" r="2.5"/><circle cx="112" cy="121" r="2.5"/><circle cx="135" cy="72" r="2.5"/><circle cx="152" cy="60" r="2.5"/><circle cx="170" cy="68" r="2.5"/><circle cx="188" cy="62" r="2.5"/><circle cx="205" cy="80" r="2.5"/></g></svg></a>
+    <a class="pic" href="projects/data-science.html" aria-label="Is my cycle normal?"><svg viewBox="0 0 180 180"><rect width="180" height="180" fill="#f3e6e3"/><path d="M18 118 C50 120 66 116 78 114 C90 112 94 70 104 66 C122 60 140 62 150 68 C158 74 160 110 166 116" fill="none" stroke="#b76e79" stroke-width="3" stroke-linecap="round"/><g fill="#b76e79" opacity=".45"><circle cx="28" cy="122" r="2.5"/><circle cx="44" cy="114" r="2.5"/><circle cx="60" cy="121" r="2.5"/><circle cx="74" cy="112" r="2.5"/><circle cx="88" cy="118" r="2.5"/><circle cx="104" cy="72" r="2.5"/><circle cx="118" cy="60" r="2.5"/><circle cx="132" cy="67" r="2.5"/><circle cx="146" cy="61" r="2.5"/><circle cx="158" cy="82" r="2.5"/></g></svg></a>
     <div>
       <div class="kind">Health data · In progress</div>
       <h3><a href="projects/data-science.html">Is my cycle normal?</a></h3>
@@ -29,7 +28,7 @@ title: "Projects"
   </div>
 
   <div class="frow">
-    <a class="pic word" href="https://indico-dpt.unige.ch/event/1/">CosmoFONDUE</a>
+    <a class="pic word" href="https://indico-dpt.unige.ch/event/1/">Cosmo<br>FONDUE</a>
     <div>
       <div class="kind">Leadership</div>
       <h3><a href="https://indico-dpt.unige.ch/event/1/">CosmoFONDUE conference</a></h3>
@@ -40,7 +39,7 @@ title: "Projects"
 
 </div>
 
-<h2 class="projsec o">Other projects</h2>
+<div class="talkshead"><h2>Other projects</h2></div>
 <div class="others">
   <div class="oth">
     <b>What will the next giant radio telescope reveal?</b>
