@@ -73,7 +73,7 @@ title: "Profile"
     <div class="entry">
       <div class="top"><b>Professional development</b><span class="when">2025 – present</span></div>
       <div class="where">Machine learning &amp; data science</div>
-      <ul><li>Full-time transition into machine learning and applied data science, building on my research background in statistical modelling.</li><li>Strengthening my project management credentials.</li></ul>
+      <ul><li>Full-time transition into machine learning and applied data science, building on my research background in statistical modelling.</li><li>Strengthening my project management credentials.</li><li>Building end-to-end data projects, from statistical modelling of wearable health data to machine-learning classification: see <a href="projects.html">Projects</a>.</li></ul>
     </div>
     <div class="entry">
       <div class="top"><b>Postdoctoral researcher</b><span class="when">2023 – 2025</span></div>
