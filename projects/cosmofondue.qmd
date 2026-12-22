@@ -1,0 +1,24 @@
+---
+title: "CosmoFONDUE conference"
+description: "Founding and chairing an international cosmology conference at the University of Geneva."
+---
+
+```{=html}
+<div class="pagehead"><span class="tag">Project management</span> <span class="tag">Fundraising</span> <span class="tag">Team leadership</span><h1><em>CosmoFONDUE conference</em></h1><p>I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.</p></div>
+```
+
+## Overview
+
+CosmoFONDUE is an international cosmology conference that I founded with my colleagues at the University of Geneva. As chair, I managed the full project lifecycle, from the first idea to the event itself.
+
+## What I did
+
+- **Fundraising:** raised CHF 12,500 to fund the event.
+- **Team leadership:** led an organising committee of 6 people.
+- **Budget and logistics:** managed the budget, the venue and the practical organisation.
+- **Stakeholder coordination:** worked with 100+ participants, university services and external providers.
+
+```{=html}
+<p><a class="btn paperbtn" href="https://indico-dpt.unige.ch/event/1/">Conference website</a></p>
+<a class="backlink" href="../projects.html">← All projects</a>
+```

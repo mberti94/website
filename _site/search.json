@@ -4,7 +4,7 @@
     "href": "profile.html",
     "title": "Profile",
     "section": "",
-    "text": "Profile\n\n\n  \n    6years of research\n    9publications\n    180+citations\n    10+international conference talks\n  \n\n  \n    Path\n    \n      BSc PhysicsTrieste · 2013–16\n      MSc PhysicsTrieste · 2016–19\n      PhDSISSA · 2019–23\n      PostdocGeneva · 2023–25\n      Data science2025 –\n    \n  \n\n  \n    Education\n    \n      2023PhD in Astroparticle PhysicsSISSA, Triestesumma cum laude\n      2019MSc in PhysicsUniversity of Triestesumma cum laude\n      2016BSc in PhysicsUniversity of Triestesumma cum laude\n    \n  \n\n  \n    Certifications\n    \n      2026Data ScientistDataCampexpected\n      2026Machine Learning SpecializationStanford Onlineexpected\n      2026HERMES 5 FoundationsTÜV SÜDproject management\n    \n  \n\n  \n    Expertise\n    \n      MethodsMathematical modellingHigh-dimensional data analysisParameter estimation & model fittingSimulated (mock) datasetsModel-independent reconstructionCombining multiple datasets\n      StatisticsBayesian inferenceMCMCFisher matrix forecastingLikelihood constructionPredictive modelling & forecastingUncertainty quantification\n      ProgrammingPythonSQLGitBashFortran\n      DataPandasNumPySciPyscikit-learnMatplotlibTableauExcel\n      EnvironmentsJupyterLinuxHPC clustersLaTeX\n      Scientific codesCosmoMCEFTCAMB\n    \n  \n\n  \n    Languages\n    \n    \n      ItalianNative\n      EnglishC2\n      FrenchB2\n    \n    Scale: A1 → C2 (CEFR)\n    \n  \n\n\n\n  Experience\n  \n    \n      Professional development2025 – present\n      Machine learning & data science\n      Full-time transition into machine learning and applied data science, building on my research background in statistical modelling.Strengthening my project management credentials.\n    \n    \n      Postdoctoral researcher2023 – 2025\n      University of Geneva\n      \n        Developed Bayesian frameworks to test theoretical models against large cosmological datasets, leading to 5 peer-reviewed publications.\n        Led a 15-member international team in the ESA Euclid Theory Science Working Group: set the roadmap, assigned workstreams and coordinated deliverables with external groups.\n        Founded and chaired the CosmoFONDUE conference, from fundraising (CHF 12,500) to running a 100+ person international event.\n        Taught Bachelor's and Master's physics courses in English and French.\n      \n    \n    \n      PhD researcher2019 – 2023\n      SISSA, Trieste\n      \n        Built a statistical pipeline in Python and Fortran to forecast how well next-generation radio telescope surveys will constrain theoretical models.\n        Authored 4 peer-reviewed publications, taking projects independently from idea to publication.\n        Presented at 10+ international conferences, including 3 invited talks.\n      \n    \n  \n\n\n\n\n\n\n  Beyond work\n  Soprano in the baroque choir Cappella Musicale Beata Vergine del Rosario (Trieste) for 10+ years, and former ensemble conductor·Former vice-president of the Get In Touch student association (University of Trieste)·Ballet·Knitting"
+    "text": "Profile\n\n\n  \n    6years of research\n    9publications\n    180+citations\n    10+international conference talks\n  \n\n  \n    Path\n    \n      BSc PhysicsTrieste · 2013–16\n      MSc PhysicsTrieste · 2016–19\n      PhDSISSA · 2019–23\n      PostdocGeneva · 2023–25\n      Data science2025 –\n    \n  \n\n  \n    Education\n    \n      2023PhD in Astroparticle PhysicsSISSA, Triestesumma cum laude\n      2019MSc in PhysicsUniversity of Triestesumma cum laude\n      2016BSc in PhysicsUniversity of Triestesumma cum laude\n    \n  \n\n  \n    Certifications\n    \n      2026Data ScientistDataCamp\n      2027AI EngineerDataCampexpected\n      2026HERMES 5 FoundationsTÜV SÜDproject management\n    \n  \n\n  \n    Expertise\n    \n      MethodsMathematical modellingHigh-dimensional data analysisParameter estimation & model fittingSimulated (mock) datasetsModel-independent reconstructionCombining multiple datasets\n      StatisticsBayesian inferenceMCMCFisher matrix forecastingLikelihood constructionPredictive modelling & forecastingUncertainty quantification\n      ProgrammingPythonSQLGitBashFortran\n      DataPandasNumPySciPyscikit-learnMatplotlibTableauExcel\n      EnvironmentsJupyterLinuxHPC clustersLaTeX\n      Scientific codesCosmoMCEFTCAMB\n    \n  \n\n  \n    Languages\n    \n    \n      ItalianNative\n      EnglishC2\n      FrenchB2\n    \n    Scale: A1 → C2 (CEFR)\n    \n  \n\n\n\n  Experience\n  \n    \n      Professional development2025 – present\n      Machine learning & data science\n      Full-time transition into machine learning and applied data science, building on my research background in statistical modelling.Strengthening my project management credentials.\n    \n    \n      Postdoctoral researcher2023 – 2025\n      University of Geneva\n      \n        Developed Bayesian frameworks to test theoretical models against large cosmological datasets, leading to 5 peer-reviewed publications.\n        Led a 15-member international team in the ESA Euclid Theory Science Working Group: set the roadmap, assigned workstreams and coordinated deliverables with external groups.\n        Founded and chaired the CosmoFONDUE conference, from fundraising (CHF 12,500) to running a 100+ person international event.\n        Taught Bachelor's and Master's physics courses in English and French.\n      \n    \n    \n      PhD researcher2019 – 2023\n      SISSA, Trieste\n      \n        Built a statistical pipeline in Python and Fortran to forecast how well next-generation radio telescope surveys will constrain theoretical models.\n        Authored 4 peer-reviewed publications, taking projects independently from idea to publication.\n        Presented at 10+ international conferences, including 3 invited talks.\n      \n    \n  \n\n\n\n\n\n\n  Beyond work\n  Soprano in the baroque choir Cappella Musicale Beata Vergine del Rosario (Trieste) for 10+ years, and former ensemble conductor·Former vice-president of the Get In Touch student association (University of Trieste)·Ballet·Knitting"
   },
   {
     "objectID": "index.html",
@@ -49,41 +49,6 @@
     "text": "Techniques\n\n  SimulationGenerating realistic synthetic data with instrument effects and noise, to test an analysis before real data exist.\n  InferenceBayesian analysis, MCMC in high dimensions, marginalising over nuisance parameters, uncertainty quantification.\n  DataDesigning summary statistics, building full covariance matrices, combining independent datasets in one likelihood.\n  EngineeringExtending a large scientific codebase, writing custom likelihoods, reducing model dimensionality for faster convergence.\n\n\nRead the full paper\n\n← All projects"
   },
   {
-    "objectID": "projects/data-science.html",
-    "href": "projects/data-science.html",
-    "title": "Is my cycle normal?",
-    "section": "",
-    "text": "In progressIs a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm."
-  },
-  {
-    "objectID": "projects/data-science.html#overview",
-    "href": "projects/data-science.html#overview",
-    "title": "Is my cycle normal?",
-    "section": "Overview",
-    "text": "Overview\nBasal body temperature rises after ovulation and falls again before the next period. The exact shape of this curve (when it rises, how fast, how long it stays high) carries information about the cycle. This project fits flexible models to temperature data from wearable sensors and compares them, to define what a “typical” curve looks like and how much it varies. The longer-term goal is to flag cycles that look unusual, for example as a possible early sign of conditions such as endometriosis. This is exploratory research, not a medical tool."
-  },
-  {
-    "objectID": "projects/data-science.html#approach",
-    "href": "projects/data-science.html#approach",
-    "title": "Is my cycle normal?",
-    "section": "Approach",
-    "text": "Approach\nTo be written."
-  },
-  {
-    "objectID": "projects/data-science.html#results",
-    "href": "projects/data-science.html#results",
-    "title": "Is my cycle normal?",
-    "section": "Results",
-    "text": "Results\nTo be written."
-  },
-  {
-    "objectID": "projects/data-science.html#tools",
-    "href": "projects/data-science.html#tools",
-    "title": "Is my cycle normal?",
-    "section": "Tools",
-    "text": "Tools\nPython · Bayesian inference (MCMC) · model comparison · wearable sensor data\n← All projects"
-  },
-  {
     "objectID": "projects/dark-energy-desi.html",
     "href": "projects/dark-energy-desi.html",
     "title": "Data-driven whispers from the dark side of the Universe",
@@ -119,11 +84,67 @@
     "text": "Techniques\n\n  ModellingNon-parametric regression with splines, choosing an interpretable target variable, controlling model complexity.\n  InferenceBayesian analysis, MCMC in high dimensions, convergence and sampler cross-checks, uncertainty quantification.\n  DataCombining heterogeneous datasets in one likelihood, testing a suspected systematic error.\n  EngineeringExtending a large scientific codebase, writing custom likelihoods, validating against reference tools.\n\n\nRead the full paper\n\n← All projects"
   },
   {
+    "objectID": "projects/data-science.html",
+    "href": "projects/data-science.html",
+    "title": "Is my cycle normal?",
+    "section": "",
+    "text": "In progressIs a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm."
+  },
+  {
+    "objectID": "projects/data-science.html#overview",
+    "href": "projects/data-science.html#overview",
+    "title": "Is my cycle normal?",
+    "section": "Overview",
+    "text": "Overview\nBasal body temperature rises after ovulation and falls again before the next period. The exact shape of this curve (when it rises, how fast, how long it stays high) carries information about the cycle. This project fits flexible models to temperature data from wearable sensors and compares them, to define what a “typical” curve looks like and how much it varies. The longer-term goal is to flag cycles that look unusual, for example as a possible early sign of conditions such as endometriosis. This is exploratory research, not a medical tool."
+  },
+  {
+    "objectID": "projects/data-science.html#approach",
+    "href": "projects/data-science.html#approach",
+    "title": "Is my cycle normal?",
+    "section": "Approach",
+    "text": "Approach\nTo be written."
+  },
+  {
+    "objectID": "projects/data-science.html#results",
+    "href": "projects/data-science.html#results",
+    "title": "Is my cycle normal?",
+    "section": "Results",
+    "text": "Results\nTo be written."
+  },
+  {
+    "objectID": "projects/data-science.html#tools",
+    "href": "projects/data-science.html#tools",
+    "title": "Is my cycle normal?",
+    "section": "Tools",
+    "text": "Tools\nPython · Bayesian inference (MCMC) · model comparison · wearable sensor data\n← All projects"
+  },
+  {
+    "objectID": "projects/cosmofondue.html",
+    "href": "projects/cosmofondue.html",
+    "title": "CosmoFONDUE conference",
+    "section": "",
+    "text": "Project management Fundraising Team leadershipI founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event."
+  },
+  {
+    "objectID": "projects/cosmofondue.html#overview",
+    "href": "projects/cosmofondue.html#overview",
+    "title": "CosmoFONDUE conference",
+    "section": "Overview",
+    "text": "Overview\nCosmoFONDUE is an international cosmology conference that I founded with my colleagues at the University of Geneva. As chair, I managed the full project lifecycle, from the first idea to the event itself."
+  },
+  {
+    "objectID": "projects/cosmofondue.html#what-i-did",
+    "href": "projects/cosmofondue.html#what-i-did",
+    "title": "CosmoFONDUE conference",
+    "section": "What I did",
+    "text": "What I did\n\nFundraising: raised CHF 12,500 to fund the event.\nTeam leadership: led an organising committee of 6 people.\nBudget and logistics: managed the budget, the venue and the practical organisation.\nStakeholder coordination: worked with 100+ participants, university services and external providers.\n\nConference website\n← All projects"
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Projects\n\n\n\n  \n    \n    \n      Bayesian inferenceMCMCData-driven reconstruction\n      Data-driven whispers from the dark side of the Universe\n      Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.\n      Read more →Full paper →\n    \n  \n\n  \n    \n    \n      In progressData scienceStatistical modellingHealth data\n      Is my cycle normal?\n      Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.\n      Read more →GitHub →\n    \n  \n\n  \n    \n    \n      Project managementFundraisingTeam leadership\n      CosmoFONDUE conference\n      I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.\n      Conference website →\n    \n  \n\n\n\nOther projects\n\n  \n    What will the next giant radio telescope reveal?\n    Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.\n    DetailsPaper\n  \n  \n    Which recipes bring more traffic to a recipe website?\n    A business case with two classification models that pick high-traffic recipes correctly 85% of the time.\n    GitHubExplorer"
+    "text": "Projects\n\n\n\n  \n    \n    \n      Bayesian inferenceMCMCData-driven reconstruction\n      Data-driven whispers from the dark side of the Universe\n      Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.\n      Full paper|Read more →\n    \n  \n\n  \n    \n    \n      In progressData scienceStatistical modellingHealth data\n      Is my cycle normal?\n      Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.\n      GitHub|Read more →\n    \n  \n\n  \n    \n    \n      Project managementFundraisingTeam leadership\n      CosmoFONDUE conference\n      I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.\n      Conference website|Read more →\n    \n  \n\n\n\nOther projects\n\n  \n    What will the next giant radio telescope reveal?\n    Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.\n    DetailsPaper\n  \n  \n    Which recipes bring more traffic to a recipe website?\n    A business case with two classification models that pick high-traffic recipes correctly 85% of the time.\n    GitHubExplorer"
   },
   {
     "objectID": "publications.html",
