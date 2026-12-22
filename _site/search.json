@@ -98,25 +98,39 @@
     "text": "Overview\nBasal body temperature rises after ovulation and falls again before the next period. The exact shape of this curve (when it rises, how fast, how long it stays high) carries information about the cycle. This project fits flexible models to temperature data from wearable sensors and compares them, to define what a “typical” curve looks like and how much it varies. The longer-term goal is to flag cycles that look unusual, for example as a possible early sign of conditions such as endometriosis. This is exploratory research, not a medical tool."
   },
   {
+    "objectID": "projects/data-science.html#data",
+    "href": "projects/data-science.html#data",
+    "title": "Is my cycle normal?",
+    "section": "Data",
+    "text": "Data\nNightly wrist temperature from the author’s own records (Apple Watch): 16 consecutive natural cycles of 25 to 31 days. The raw data stay private. The public code runs on synthetic cycles generated to resemble them, so anyone can reproduce the analysis."
+  },
+  {
     "objectID": "projects/data-science.html#approach",
     "href": "projects/data-science.html#approach",
     "title": "Is my cycle normal?",
     "section": "Approach",
-    "text": "Approach\nTo be written."
+    "text": "Approach\nA simple, interpretable model. I describe the curve of one cycle with two levels and two smooth transitions: a low level in the first half of the cycle, a rise after ovulation, a high level, and a drop before the next period. Each part has a clear physiological meaning: the size of the rise, the day it happens, how fast it happens, and when the temperature falls again. Day-to-day noise is modelled with short-term memory (an AR(1) process), since one warm night tends to be followed by another.\nModel comparison. The usual choice in the literature is a simple step from low to high. I compare four models of increasing flexibility (a step, one smooth rise, a smooth rise and drop, and a free-form spline), using the Akaike information criterion to balance goodness of fit against complexity. The comparison is done on three levels:\n\neach cycle on its own;\nall cycles together, with shared transition shapes;\nthe day-by-day average.\n\nPer-cycle markers. For each cycle the fit returns a small set of markers (rise size, rise day, luteal length and noise level), which are the building blocks for defining a normal range."
   },
   {
-    "objectID": "projects/data-science.html#results",
-    "href": "projects/data-science.html#results",
+    "objectID": "projects/data-science.html#results-so-far",
+    "href": "projects/data-science.html#results-so-far",
     "title": "Is my cycle normal?",
-    "section": "Results",
-    "text": "Results\nTo be written."
+    "section": "Results so far",
+    "text": "Results so far\n\nOne cycle is not enough to see the full shape. With about 27 nights per cycle, simple models usually win: the data cannot support many parameters.\nFitted together, the cycles show a clear shape. The temperature is flat in the first half, rises by about 0.4 °C around day 17, peaks around days 21–23 and falls steadily before the next period.\nThe drop before the period is real. A curve with a smooth rise and a smooth drop describes the data as well as the free-form spline. A curve with only the rise is clearly worse."
+  },
+  {
+    "objectID": "projects/data-science.html#next-steps",
+    "href": "projects/data-science.html#next-steps",
+    "title": "Is my cycle normal?",
+    "section": "Next steps",
+    "text": "Next steps\nExtend the comparison to a public dataset of many participants, and use the per-cycle markers to define what a normal cycle looks like."
   },
   {
     "objectID": "projects/data-science.html#tools",
     "href": "projects/data-science.html#tools",
     "title": "Is my cycle normal?",
     "section": "Tools",
-    "text": "Tools\nPython · Bayesian inference (MCMC) · model comparison · wearable sensor data\n← All projects"
+    "text": "Tools\nPython · NumPy · SciPy · Bayesian inference (MCMC) · model comparison · pytest\nCode on GitHub\n← All projects"
   },
   {
     "objectID": "projects/cosmofondue.html",

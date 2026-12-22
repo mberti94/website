@@ -146,17 +146,37 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="overview">Overview</h2>
 <p>Basal body temperature rises after ovulation and falls again before the next period. The exact shape of this curve (when it rises, how fast, how long it stays high) carries information about the cycle. This project fits flexible models to temperature data from wearable sensors and compares them, to define what a “typical” curve looks like and how much it varies. The longer-term goal is to flag cycles that look unusual, for example as a possible early sign of conditions such as endometriosis. This is exploratory research, not a medical tool.</p>
 </section>
+<section id="data" class="level2">
+<h2 data-anchor-id="data">Data</h2>
+<p>Nightly wrist temperature from the author’s own records (Apple Watch): 16 consecutive natural cycles of 25 to 31 days. The raw data stay private. The public code runs on <strong>synthetic cycles</strong> generated to resemble them, so anyone can reproduce the analysis.</p>
+</section>
 <section id="approach" class="level2">
 <h2 data-anchor-id="approach">Approach</h2>
-<p><em>To be written.</em></p>
+<p><strong>A simple, interpretable model.</strong> I describe the curve of one cycle with two levels and two smooth transitions: a low level in the first half of the cycle, a rise after ovulation, a high level, and a drop before the next period. Each part has a clear physiological meaning: the size of the rise, the day it happens, how fast it happens, and when the temperature falls again. Day-to-day noise is modelled with short-term memory (an AR(1) process), since one warm night tends to be followed by another.</p>
+<p><strong>Model comparison.</strong> The usual choice in the literature is a simple step from low to high. I compare four models of increasing flexibility (a step, one smooth rise, a smooth rise and drop, and a free-form spline), using the Akaike information criterion to balance goodness of fit against complexity. The comparison is done on three levels:</p>
+<ol type="1">
+<li>each cycle on its own;</li>
+<li>all cycles together, with shared transition shapes;</li>
+<li>the day-by-day average.</li>
+</ol>
+<p><strong>Per-cycle markers.</strong> For each cycle the fit returns a small set of markers (rise size, rise day, luteal length and noise level), which are the building blocks for defining a normal range.</p>
 </section>
-<section id="results" class="level2">
-<h2 data-anchor-id="results">Results</h2>
-<p><em>To be written.</em></p>
+<section id="results-so-far" class="level2">
+<h2 data-anchor-id="results-so-far">Results so far</h2>
+<ul>
+<li><strong>One cycle is not enough to see the full shape.</strong> With about 27 nights per cycle, simple models usually win: the data cannot support many parameters.</li>
+<li><strong>Fitted together, the cycles show a clear shape.</strong> The temperature is flat in the first half, rises by about 0.4 °C around day 17, peaks around days 21–23 and falls steadily before the next period.</li>
+<li><strong>The drop before the period is real.</strong> A curve with a smooth rise <em>and</em> a smooth drop describes the data as well as the free-form spline. A curve with only the rise is clearly worse.</li>
+</ul>
+</section>
+<section id="next-steps" class="level2">
+<h2 data-anchor-id="next-steps">Next steps</h2>
+<p>Extend the comparison to a public dataset of many participants, and use the per-cycle markers to define what a normal cycle looks like.</p>
 </section>
 <section id="tools" class="level2">
 <h2 data-anchor-id="tools">Tools</h2>
-<p>Python · Bayesian inference (MCMC) · model comparison · wearable sensor data</p>
+<p>Python · NumPy · SciPy · Bayesian inference (MCMC) · model comparison · pytest</p>
+<p><a class="btn paperbtn" href="https://github.com/mberti94/bbt-curve">Code on GitHub</a></p>
 <a class="backlink" href="../projects.html">← All projects</a>
 
 
