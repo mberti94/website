@@ -307,7 +307,8 @@ header#quarto-header.headroom--not-top .navbar{padding:.15rem 0 .1rem!important;
 .frow h3{font-family:var(--sans); font-weight:500; font-size:1.3rem; line-height:1.3; margin:0 0 .6rem; border:none;}
 .frow h3 a{color:var(--ink); border:none;}
 .frow p{margin:0 0 .9rem; color:#4a3f43;}
-.frow .foot{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.6rem 1rem;}
+.frow .tags{display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.7rem;}
+.frow .tags .tag{margin-bottom:0;}
 .frow .stack{font-size:.85rem; color:var(--muted);}
 .frow .more{font-size:.72rem; letter-spacing:.18em; text-transform:uppercase;}
 .projsec.o{margin-top:3.5rem;}
