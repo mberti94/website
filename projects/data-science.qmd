@@ -3,7 +3,7 @@ title: "Is my cycle normal?"
 ---
 
 ```{=html}
-<div class="pagehead"><span class="tag">In progress</span><h1><em>Is my cycle normal?</em></h1><p>Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.</p></div>
+<div class="pagehead"><h1><em>Is my cycle normal?</em></h1><p>Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.</p></div>
 ```
 
 ## Overview

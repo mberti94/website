@@ -20,7 +20,7 @@ title: "Projects"
   <div class="frow">
     <a class="pic" href="projects/data-science.html" aria-label="Is my cycle normal?"><svg viewBox="0 0 180 180"><rect width="180" height="180" fill="#f3e6e3"/><path d="M18 118 C50 120 66 116 78 114 C90 112 94 70 104 66 C122 60 140 62 150 68 C158 74 160 110 166 116" fill="none" stroke="#b76e79" stroke-width="3" stroke-linecap="round"/><g fill="#b76e79" opacity=".45"><circle cx="28" cy="122" r="2.5"/><circle cx="44" cy="114" r="2.5"/><circle cx="60" cy="121" r="2.5"/><circle cx="74" cy="112" r="2.5"/><circle cx="88" cy="118" r="2.5"/><circle cx="104" cy="72" r="2.5"/><circle cx="118" cy="60" r="2.5"/><circle cx="132" cy="67" r="2.5"/><circle cx="146" cy="61" r="2.5"/><circle cx="158" cy="82" r="2.5"/></g></svg></a>
     <div>
-      <div class="tags"><span class="tag">In progress</span><span class="tag">Data science</span><span class="tag">Statistical modelling</span><span class="tag">Health data</span></div>
+      <div class="tags"><span class="tag">Data science</span><span class="tag">Statistical modelling</span><span class="tag">Health data</span></div>
       <h3><a href="projects/data-science.html">Is my cycle normal?</a></h3>
       <p>Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.</p>
       <div class="foot"><a href="https://github.com/mberti94/bbt-curve">GitHub</a><span class="sep">|</span><a href="projects/data-science.html">Read more →</a></div>
