@@ -5,30 +5,52 @@ title: "Projects"
 ```{=html}
 <div class="pagehead"><h1><em>Projects</em></h1></div>
 
-<div class="proj">
-  <div>
-    <div class="tags"><span class="tag">Bayesian inference</span><span class="tag">MCMC</span><span class="tag">Data-driven reconstruction</span></div>
-    <h3><a href="projects/dark-energy-desi.html">Data-driven whispers from the dark side of the Universe</a></h3>
-    <p>Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.</p>
-    <a class="more" href="projects/dark-energy-desi.html">Read more →</a>
+<h2 class="projsec">Featured</h2>
+<div class="featured">
+
+  <div class="frow">
+    <a class="pic" href="projects/dark-energy-desi.html"><img src="img/desi-cover.jpg" alt="Cover art for the dark energy paper"></a>
+    <div>
+      <div class="kind">Research paper</div>
+      <h3><a href="projects/dark-energy-desi.html">Data-driven whispers from the dark side of the Universe</a></h3>
+      <p>Is the mysterious energy driving the expansion of the Universe constant, or does it change over time? I built a flexible statistical model that lets the data answer, without forcing it into a predefined shape.</p>
+      <div class="foot"><span class="stack">Bayesian inference · MCMC · Data-driven reconstruction</span><a class="more" href="projects/dark-energy-desi.html">Read more →</a></div>
+    </div>
   </div>
+
+  <div class="frow">
+    <a class="pic" href="projects/data-science.html" aria-label="Is my cycle normal?"><svg viewBox="0 0 240 180" preserveAspectRatio="xMidYMid slice"><rect width="240" height="180" fill="#f3e6e3"/><path d="M20 120 C70 122 90 118 105 116 C118 114 122 70 135 66 C160 60 185 64 198 70 C208 76 212 112 222 118" fill="none" stroke="#b76e79" stroke-width="3" stroke-linecap="round"/><g fill="#b76e79" opacity=".45"><circle cx="35" cy="124" r="2.5"/><circle cx="55" cy="116" r="2.5"/><circle cx="75" cy="123" r="2.5"/><circle cx="95" cy="114" r="2.5"/><circle cx="112" cy="121" r="2.5"/><circle cx="135" cy="72" r="2.5"/><circle cx="152" cy="60" r="2.5"/><circle cx="170" cy="68" r="2.5"/><circle cx="188" cy="62" r="2.5"/><circle cx="205" cy="80" r="2.5"/></g></svg></a>
+    <div>
+      <div class="kind">Health data · In progress</div>
+      <h3><a href="projects/data-science.html">Is my cycle normal?</a></h3>
+      <p>Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.</p>
+      <div class="foot"><span class="stack">Bayesian inference · Model comparison · Wearable data</span><a class="more" href="projects/data-science.html">Read more →</a></div>
+    </div>
+  </div>
+
+  <div class="frow">
+    <a class="pic word" href="https://indico-dpt.unige.ch/event/1/">CosmoFONDUE</a>
+    <div>
+      <div class="kind">Leadership</div>
+      <h3><a href="https://indico-dpt.unige.ch/event/1/">CosmoFONDUE conference</a></h3>
+      <p>I founded and chaired an international cosmology conference at the University of Geneva: from fundraising (CHF 12,500) to leading the organising committee and running a 100+ person event.</p>
+      <div class="foot"><span class="stack">Project management · Fundraising · Team leadership</span><a class="more" href="https://indico-dpt.unige.ch/event/1/">Conference website →</a></div>
+    </div>
+  </div>
+
 </div>
 
-<div class="proj">
-  <div>
-    <div class="tags"><span class="tag">Simulation</span><span class="tag">Bayesian inference</span><span class="tag">MCMC</span><span class="tag">Uncertainty quantification</span></div>
-    <h3><a href="projects/radio-forecasts.html">What will the next giant radio telescope reveal?</a></h3>
-    <p>Before a new telescope collects any data, how much will it actually tell us? I simulated realistic observations from the SKA Observatory and ran the full statistical analysis on them, to forecast how much they will sharpen our picture of the Universe.</p>
-    <a class="more" href="projects/radio-forecasts.html">Read more →</a>
+<h2 class="projsec o">Other projects</h2>
+<div class="others">
+  <div class="oth">
+    <b>What will the next giant radio telescope reveal?</b>
+    <span>Forecasting what the SKA Observatory will tell us, by simulating its data and running the full Bayesian analysis on it.</span>
+    <div class="lk"><a href="projects/radio-forecasts.html">Details</a><a href="https://academic.oup.com/mnras/article/521/3/3221/7070719">Paper</a></div>
   </div>
-</div>
-
-<div class="proj soon">
-  <div>
-    <div class="tags"><span class="tag">Coming soon</span><span class="tag">Python</span><span class="tag">scikit-learn</span></div>
-    <h3><a href="projects/data-science.html">Is my cycle normal?</a></h3>
-    <p>An applied machine-learning project on real-world data, in progress.</p>
-    <a class="more" href="projects/data-science.html">Read more →</a>
+  <div class="oth">
+    <b>Which recipes bring more traffic to a recipe website?</b>
+    <span>A business case with two classification models that pick high-traffic recipes correctly 85% of the time.</span>
+    <div class="lk"><a href="https://github.com/mberti94/recipe-traffic">GitHub</a><a href="https://mberti94.github.io/recipe-traffic/explorer/">Explorer</a></div>
   </div>
 </div>
 ```

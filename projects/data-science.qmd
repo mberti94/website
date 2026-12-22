@@ -3,12 +3,12 @@ title: "Is my cycle normal?"
 ---
 
 ```{=html}
-<div class="pagehead"><span class="tag">Coming soon</span><h1><em>Is my cycle normal?</em></h1><p>An applied machine-learning project, in progress.</p></div>
+<div class="pagehead"><span class="tag">In progress</span><h1><em>Is my cycle normal?</em></h1><p>Is a menstrual cycle within the normal range, and how would we know? I'm building a statistical model of how body temperature changes across the cycle, as a first step towards spotting cycles that fall outside the norm.</p></div>
 ```
 
 ## Overview
 
-An applied machine-learning project on real-world data, in progress.
+Basal body temperature rises after ovulation and falls again before the next period. The exact shape of this curve (when it rises, how fast, how long it stays high) carries information about the cycle. This project fits flexible models to temperature data from wearable sensors and compares them, to define what a "typical" curve looks like and how much it varies. The longer-term goal is to flag cycles that look unusual, for example as a possible early sign of conditions such as endometriosis. This is exploratory research, not a medical tool.
 
 ## Approach
 
@@ -20,7 +20,7 @@ An applied machine-learning project on real-world data, in progress.
 
 ## Tools
 
-Python · scikit-learn
+Python · Bayesian inference (MCMC) · model comparison · wearable sensor data
 
 
 
